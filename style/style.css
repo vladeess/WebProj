@@ -1,0 +1,156 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.vertical-text {
+    opacity: 0;
+    transform: translateY(-100%);
+    animation: slideDown 1s forwards;
+}
+
+@keyframes slideDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content {
+    opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 0.5s forwards 1s;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.pizza-container {
+    display: flex;
+    justify-content: space-around;
+    opacity: 0;
+    transform: translateY(100%);
+    animation: slideUp 1s forwards 1.5s;
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.pizza {
+    width: 200px;
+    transition: transform 0.3s;
+}
+
+.pizza:hover {
+    transform: scale(1.1);
+}
+
+.pizza-text {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url(../img/bg.jpg);
+    color: white;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.content-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.text-content {
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+    
+}
+
+.text-content h1,
+.text-content p {
+    color: white;
+}
+
+
+.pizza-image {
+    animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url(../img/bg.jpg);
+    color: white;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.content-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.text-content {
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.pizza-image {
+    animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+body {
+    background-image: url(../img/bg.jpg);
+}
+
+.content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.text-white {
+    color: white;
+}
